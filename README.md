@@ -97,6 +97,7 @@ To consistently practice algorithmic problem-solving, rigorously analyze time an
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mahtabansari501/Leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/mahtabansari501/Leetcode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/mahtabansari501/Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/mahtabansari501/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -109,6 +110,7 @@ To consistently practice algorithmic problem-solving, rigorously analyze time an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/mahtabansari501/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/mahtabansari501/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
