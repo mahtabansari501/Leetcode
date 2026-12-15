@@ -51,6 +51,7 @@ To consistently practice algorithmic problem-solving, rigorously analyze time an
 | [0047-permutations-ii](https://github.com/mahtabansari501/Leetcode/tree/main/0047-permutations-ii/) | Medium |
 | [0078-subsets](https://github.com/mahtabansari501/Leetcode/tree/main/0078-subsets/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/mahtabansari501/Leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/mahtabansari501/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2256-minimum-average-difference](https://github.com/mahtabansari501/Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/mahtabansari501/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mahtabansari501/Leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -70,6 +71,7 @@ To consistently practice algorithmic problem-solving, rigorously analyze time an
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/mahtabansari501/Leetcode/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/mahtabansari501/Leetcode/tree/main/0037-sudoku-solver/) | Hard |
+| [1992-find-all-groups-of-farmland](https://github.com/mahtabansari501/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -151,6 +153,7 @@ To consistently practice algorithmic problem-solving, rigorously analyze time an
 | [0113-path-sum-ii](https://github.com/mahtabansari501/Leetcode/tree/main/0113-path-sum-ii/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/mahtabansari501/Leetcode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0337-house-robber-iii](https://github.com/mahtabansari501/Leetcode/tree/main/0337-house-robber-iii/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/mahtabansari501/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/mahtabansari501/Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -159,6 +162,7 @@ To consistently practice algorithmic problem-solving, rigorously analyze time an
 | [0104-maximum-depth-of-binary-tree](https://github.com/mahtabansari501/Leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/mahtabansari501/Leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/mahtabansari501/Leetcode/tree/main/0112-path-sum/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/mahtabansari501/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
