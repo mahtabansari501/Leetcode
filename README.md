@@ -61,6 +61,7 @@ To consistently practice algorithmic problem-solving, rigorously analyze time an
 | [3693-climbing-stairs-ii](https://github.com/mahtabansari501/Leetcode/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mahtabansari501/Leetcode/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mahtabansari501/Leetcode/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/mahtabansari501/Leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -190,6 +191,7 @@ To consistently practice algorithmic problem-solving, rigorously analyze time an
 | ------- | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/mahtabansari501/Leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2256-minimum-average-difference](https://github.com/mahtabansari501/Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/mahtabansari501/Leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
