@@ -52,6 +52,7 @@ To consistently practice algorithmic problem-solving, rigorously analyze time an
 | [0078-subsets](https://github.com/mahtabansari501/Leetcode/tree/main/0078-subsets/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/mahtabansari501/Leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/mahtabansari501/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mahtabansari501/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/mahtabansari501/Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/mahtabansari501/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mahtabansari501/Leetcode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -67,6 +68,7 @@ To consistently practice algorithmic problem-solving, rigorously analyze time an
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/mahtabansari501/Leetcode/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/mahtabansari501/Leetcode/tree/main/0037-sudoku-solver/) | Hard |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mahtabansari501/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/mahtabansari501/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/mahtabansari501/Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 ## Matrix
@@ -102,6 +104,7 @@ To consistently practice algorithmic problem-solving, rigorously analyze time an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0282-expression-add-operators](https://github.com/mahtabansari501/Leetcode/tree/main/0282-expression-add-operators/) | Hard |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mahtabansari501/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mahtabansari501/Leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/mahtabansari501/Leetcode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/mahtabansari501/Leetcode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -208,4 +211,8 @@ To consistently practice algorithmic problem-solving, rigorously analyze time an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/mahtabansari501/Leetcode/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mahtabansari501/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 <!---LeetCode Topics End-->
