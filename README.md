@@ -215,4 +215,8 @@ To consistently practice algorithmic problem-solving, rigorously analyze time an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mahtabansari501/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/mahtabansari501/Leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
