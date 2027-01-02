@@ -9,10 +9,6 @@ public:
             a[s[i]-'a'].push_back(i);
             b[t[i]-'a'].push_back(i);
         }
-        for(int i=0;i<26;i++){
-            sort(b[i].begin(),b[i].end());
-            sort(a[i].begin(),a[i].end());
-        }
         ll sum=0;
         for(int i=0;i<26;i++){
             for(int j=0;j<a[i].size();j++){
